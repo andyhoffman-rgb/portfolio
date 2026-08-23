@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Noro | Web Developer & Portfolio</title>
+        <link rel="stylesheet" href="style.css">
+        <!--Font Awesome Icons-->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    </head>
+    <body>
+        <!--Navbar-->
+        <header class="navbar">
+            <div class="logo">Noro<span>.dev</span></div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#skills">Skills</a></li>
+                    <li><a href="#experience">Experience</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#contact" class="btn-primary">Hire Me</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <!--Hero Section-->
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Hi, I'm<span class="highlight">Noro</span></h1>
+                <p>Freelance Web Development & Management Enthusiast</p>
+                <p class="sub-text">I design clean, modern, and responsive website that help local businesses and creators build
+                    a strong online presence</p>
+                <div class="hero-btns">
+                    <a href="#projects" class="btn-primary">View My Work</a>
+                    <a href="#contact" class="btn-secondary">Get In Touch</a>
+                </div>
+            </div>
+        </section>
+        <!--About Section-->
+        <section id="about" class="section">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-card">
+                <p>I am a passionate developer focused on building 
+                    functional, user-friendly web solutions. From business
+                    landing pages to personal portfolios, I prioritize responsive
+                    design, easy navigation, and clean execution to open up 
+                    internship and freelance opportunities.</p>
+            </div>
+        </section>
+        <!--Skill Section-->
+        <section id="skills" class="section">
+            <h2 class="section-title">Core Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <i class="fa-brands fa-html5"></i>
+                    <h3>HTML5 & CSS3</h3>
+                    <p>Semantic code, custom styling, and responsive site layouts.</p>
+            </div>
+            <div class="skill-card">
+                <i class="fa-solid fa-sitemap"></i>
+                <h3> Multi-Page navigation</h3>
+                <p>Structure clear navigation links across complex site menus.</p>
+            </div>
+            <div class="skill-card">
+                <i class="fa-solid fa-mobile-screen-button"></i>
+                <h3>Responsive Design</h3>
+                <p>Optimizing web pages for seamless viewing across all screen sizes.</p>
+            </div>
+            <div class="skill-card">
+                <i class="fa-solid fa-lightbulb"></i>
+                <h3>business Strategy</h3>
+                <p>Integrating clear calls-to-action and key product showcases.</p>
+            </div>
+        </div>
+        </section>
+        <!--Experience Section-->
+        <section id="experience" class="section">
+            <h2 class="section-title">Experience & Operations</h2>
+            <div class="about card">
+                <h3>Data Entry & Event Cordinators</h3>
+                <p style="color: var(-accent-color); margin-bottom: 1rem; font-weight: 600;">Martial Arts Event Management</p>
+                <ul style="text-align: left; max-width: 650px; margin: 0 auto; color: var(--text-muted); line-height: 1.8;">
+                    <li>Managed digital data entry for tournament rosters, scoring logs, and bracket sequencing under tight deadlines.</li>
+                    <li>Maintained strict attention to detail and accuracy across athlete metrics, point registrations, and official match outcomes.</li>
+                    <li>Utilized strong organizational workflows to cross-check participant documentation and enforce compliance.</li>
+                    <li>Proficient in clean verbatim formatting, phonetic detail tracking, and digital data management.</li>
+                </ul>
+            </div>
+        </section>
+        <!--Projects Section-->
+        <section id="projects" class="section">
+            <h2 class="section-title">Featured Projects</h2>
+            <div class="projects-grid">
+                <!--Cafe Project-->
+                <div class="project-card">
+                    <h3>Notre Cafe Website</h3>
+                    <p>A multi-page website designed for a local cafe featuring
+                        interaxtive navigation, menu showcases, gallery, and location details.</p>
+                        <div class="tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>Multi-Page</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="https://andyhoffman-rgb.github.io/project/" target="_blank" rel="noopener noreferrer" class="project-link">
+                                Live Demo<i class="fa-solid fa-arrow-up-right-from-square"></i>
+                            </a>
+                            <a href="https://andyhoffman-rgb.github.io/project/" target="_blank" rel="noopener noreferrer" class="project-link">
+                                View code<i class="fa-solid fa-code"></i>
+                            </a>
+                        </div>
+                </div>
+                <!--Portfolio Project-->
+                <div class="project-card">
+                    <div class="project-info">
+                        <h3>Personal Portfolio Website</h3>
+                        <p>A responsive dark-themed portfolio built to showcase
+                        skills, projects live demos, and freelance services.</p>
+                        <div class="tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>Responsive</span>
+                        </div>
+                        <a href="https://github.com/andyhoffman-rgb/portfolio" target="_blank" rel="noopener noreferrer" class="project-link">
+                        View code<i class="fa-solid fa-code"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--Contact Section-->
+        <section id="contact" class="section contact-section">
+            <h2 class="section-title">Let's Work Together</h2>
+            <p>Looking for a custom website or a web development intern? Let's connect!</p>
+            <form class="contact-form" action="#" method="POST">
+                <input type="text" placeholder="Your Name"required>
+                <input type="email" placeholder="Your Email"required>
+                <textarea placeholder="Your Message" rows="5"required></textarea>
+                <button type="submit" class="btn-primary">Send Message</button>
+            </form>
+        </section>
+        <!--Footer-->
+        <footer>
+            <p>&copy; 2026 Andy. Built for freelance & internship opportunities.</p>
+        </footer>
+    </body>
+</html>
